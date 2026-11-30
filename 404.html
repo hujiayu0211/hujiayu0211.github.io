@@ -70,8 +70,9 @@ footer{border-top:1px solid var(--line);padding:18px 28px;text-align:center;font
     </div>
   </div>
 </main>
-<footer>© Jasper (Jiayu Hu)</footer>
+<footer>© <span id="yr"></span> Jasper (Jiayu Hu)</footer>
 <script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
   var p = location.pathname;
   try { p = decodeURI(p); } catch (e) {}
   document.getElementById('missingPath').textContent = p;
